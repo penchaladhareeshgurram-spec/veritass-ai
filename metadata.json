@@ -1,0 +1,8 @@
+{
+  "name": "Veritas AI - Fake Content Detection System",
+  "description": "Advanced AI-powered platform to detect deepfakes, fake news, and manipulated media using Gemini 3.1.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
